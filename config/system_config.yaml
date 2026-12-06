@@ -1,0 +1,22 @@
+system:
+  project_name: "RAKSHAK-HUMS"
+  version: "1.0.0-iDEX"
+  sampling_rate_hz: 200
+  window_size_samples: 128
+  fft_bins: 32
+
+hardware:
+  default_serial_port: "COM3"
+  baud_rate: 115200
+
+thresholds:
+  calibration_frames: 20
+  warn_multiplier: 2.5
+  critical_multiplier: 5.0
+  temp_warn_celsius: 65.0
+  temp_critical_celsius: 85.0
+
+model:
+  learning_rate: 0.01
+  training_epochs: 150
+  latent_dim: 8
