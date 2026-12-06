@@ -3,7 +3,8 @@
 [![iDEX Open Challenge](https://shields.io)](https://idex.gov.in)
 [![Python 3.10+](https://shields.io)](https://python.org)
 [![PyTorch Edge-AI](https://shields.io)](https://pytorch.org)
-[![License: MIT](https://shields.io)](LICENSE)
+[![License: GPL v3](https://shields.io)](LICENSE)
+#[![License: MIT](https://shields.io)](LICENSE)
 
 **RAKSHAK-HUMS** is a ruggedized, non-invasive, 100% offline **Edge-AI Health & Usage Monitoring System (HUMS)** engineered for legacy and modern military vehicles (armoured platforms, heavy logistics trucks, and tactical field generators).
 
