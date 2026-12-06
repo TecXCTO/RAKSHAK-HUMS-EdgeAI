@@ -1,3 +1,4 @@
+```
           TOP VIEW (Cooling Fins & Mounting Ears)
        12.0       90.0 mm (Main Body)        12.0
 
@@ -28,3 +29,4 @@
 
             |  [N52 Magnet]   [N52 Magnet]  |  --- (Recessed 4mm deep, Flush bottom)
             =================================  <-- Engine / Gearbox Steel Surface
+```
