@@ -28,13 +28,19 @@ Built for extreme Indian operational theatres—from **50°C+ Thar Desert dust**
 
 ---
 
-## 🛠️ Quickstart & Local Verification
+## Quickstart & Local Verification
 
 ### 1. Clone & Install Dependencies
 ```bash
 git clone https://github.com/TecXCTO/RAKSHAK-HUMS-EdgeAI.git
 cd RAKSHAK-HUMS-EdgeAI
 pip install -r requirements.txt
+```
+### Verify All Modules Import Cleanly:
+Run a quick sanity check in terminal:
+```bash
+python -c "from src.ai_models import EdgeHealthEngine; from src.simulator import EnginePhysicsSimulator; print('ALL MODULES OK')"
+
 ```
 
 ### 2. Launch Tactical Dashboard
