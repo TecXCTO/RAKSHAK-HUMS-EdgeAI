@@ -16,6 +16,28 @@ Built for extreme Indian operational theatres—from **50°C+ Thar Desert dust**
 
 ![RAKSHAK-HUMS Architecture](docs/architecture_diagram.svg)
 
+```mermaid
+flowchart LR
+    subgraph S1["1. SENSING LAYER (IP67 Pod)"]
+        A1["3-Axis MEMS Accel (6 kHz)<br/>K-Type Thermocouple (600°C)<br/>Acoustic MEMS Sensor"]
+    end
+
+    subgraph S2["2. EDGE DSP PIPELINE"]
+        A2["Butterworth Band-Pass Filter<br/>Hanning Window + Real FFT<br/>Hilbert Envelope & Kurtosis"]
+    end
+
+    subgraph S3["3. SOVEREIGN OFFLINE AI"]
+        A3["Stage 1: Autoencoder (15s Calib)<br/>Stage 2: Transformer Classifier<br/>RUL Degradation Estimator"]
+    end
+
+    subgraph S4["4. TACTICAL OUTPUT"]
+        A4["Cabin Green/Amber/Red LED<br/>24–72 Hr Advance Warning<br/>EME Workshop Spectral UI"]
+    end
+
+    S1 --> S2 --> S3 --> S4
+```
+
+
 ---
 
 ## Key Capabilities
