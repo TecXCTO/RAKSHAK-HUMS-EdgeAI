@@ -35,6 +35,9 @@ Built for extreme Indian operational theatres—from **50°C+ Thar Desert dust**
 git clone https://github.com/TecXCTO/RAKSHAK-HUMS-EdgeAI.git
 cd RAKSHAK-HUMS-EdgeAI
 pip install -r requirements.txt
+or
+# pip install pyserial numpy scipy torch streamlit plotly
+
 ```
 ### Verify All Modules Import Cleanly:
 Run a quick sanity check in terminal:
