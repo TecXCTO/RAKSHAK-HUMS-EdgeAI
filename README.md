@@ -32,7 +32,7 @@ Built for extreme Indian operational theatres—from **50°C+ Thar Desert dust**
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone https://github.com<YOUR-GITHUB-USERNAME>/RAKSHAK-HUMS-EdgeAI.git
+git clone https://github.com/TecXCTO/RAKSHAK-HUMS-EdgeAI.git
 cd RAKSHAK-HUMS-EdgeAI
 pip install -r requirements.txt
 ```
