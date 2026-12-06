@@ -21,10 +21,10 @@
             +-------------------------------+  ---
 
             |  ///////////////////////////  |   ^  6.0 mm (Finned Lid + Viton O-Ring)
-   [M12]====|  [  Edge-AI Compute PCB   ]  |   |
-  Connector |  [  Silicone Potting Gel  ]  | 42.0 mm
+   [M12]====|  [  Edge-AI Compute PCB   ]   |   |
+  Connector |  [  Silicone Potting Gel  ]   | 42.0 mm
 
-            |  [  Accelerometer (Base)  ]  |   |
+            |  [  Accelerometer (Base)  ]   |   |
             +-------------------------------+   v  6.0 mm (Solid CNC Base Plate)
 
             |  [N52 Magnet]   [N52 Magnet]  |  --- (Recessed 4mm deep, Flush bottom)
